@@ -1,0 +1,3 @@
+/workspaces/Zero-Allocation-High-Frequency-Backtester/build/CMakeFiles/hft_backtester.dir
+/workspaces/Zero-Allocation-High-Frequency-Backtester/build/CMakeFiles/edit_cache.dir
+/workspaces/Zero-Allocation-High-Frequency-Backtester/build/CMakeFiles/rebuild_cache.dir
